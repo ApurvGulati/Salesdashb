@@ -1,0 +1,13 @@
+.Appdiv{
+  display: flex;
+  background-color: rgba(221,221,221,1);
+}
+
+body.dark-mode{
+  background-color: black;
+}
+.Appdivdark{
+  display: flex;
+  background-color: black;
+
+}

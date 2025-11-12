@@ -1,0 +1,228 @@
+.allcomp2{
+    display: flex;
+    justify-content:space-between;
+    margin-top:10px;
+    height:100px;
+    
+
+}
+.rupeeicon{
+    width: 50px;
+    height:50px;
+    position: relative;
+    right:10px;
+    
+    
+}
+
+.salesdiv{
+    display: flex;
+    justify-content: space-evenly;
+    align-items:center;
+    background-color: #ffff;
+    width:250px;
+    }
+.salesdivdark{
+    display: flex;
+    justify-content: space-evenly;
+    align-items:center;
+    background-color: rgba(38, 45, 71, 1);
+    width:250px;
+}
+.salesnumber{
+    position:relative;
+    right:45px;
+    display: flex;
+    flex-direction: column;
+}
+.salesdivdark .salesnumber span{
+    color:#ffff;
+    font-size:15px;
+    position: relative;
+    top:5px;
+    font-weight:500;
+    font-family: inherit;
+}
+.salesdivdark .salesnumber div{
+    width:0px;
+    font-size: 30px;
+    font-weight: 700;
+    color:#ffff;
+}
+.salesnumber div{
+    width:0px;
+    font-size: 30px;
+    font-weight: 700;
+    
+}
+.salesnumber span{
+    font-size:15px;
+    position: relative;
+    top:5px;
+    font-weight:500;
+    font-family: inherit;
+}
+.quantitydiv{
+    width:250px;
+    background-color: #ffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.quantitydivdark{
+    width:250px;
+    background-color: rgba(38, 45, 71, 1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.quantitydivdark .quantitynumber span{
+    
+    font-size:15px;
+    position: relative;
+    top:5px;
+    font-weight:500;
+    font-family: inherit;
+    color:#ffff;
+}
+.quantitydivdark .quantitynumber div{
+    font-size: 30px;
+    font-weight: 700;
+    color:#ffff;
+}
+.discountdiv{
+    width:250px;
+    background-color: #ffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.discountdivdark{
+    width:250px;
+    background-color: rgba(38, 45, 71, 1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.discountdivdark .discountnumber span{
+    font-size:15px;
+     font-weight:500;
+     position:relative;
+     top:5px;
+     right:20px;
+    font-family: inherit;
+    color:#ffff;
+}
+.discountdivdark .discountnumber div{
+     font-size:30px;
+     font-weight:700;
+     position:relative;
+     right:20px;
+    color:#ffff;
+}
+.profitdiv{
+    width: 250px;
+    background-color: #ffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.profitdivdark{
+    width: 250px;
+    background-color: rgba(38, 45, 71, 1);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.profitdivdark .profitnumber span{
+    font-size:15px;
+    position: relative;
+    top:5px;
+    font-weight:500;
+    font-family: inherit;
+    color:#ffff;
+}
+.profitdivdark .profitnumber div{
+     font-size:30px;
+     font-weight:700;
+     color:#ffff;
+}
+.profitnumber {
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    
+}
+.discountnumber{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.quantitynumber{
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.quanicon{
+    width:55px;
+    height:35px;
+    position:relative;
+    right:10px;
+}
+.quantitynumber div{
+    
+    font-size: 30px;
+    font-weight: 700;
+}
+.quantitynumber span{
+
+    font-size:15px;
+    position: relative;
+    top:5px;
+    font-weight:500;
+    font-family: inherit;
+
+}
+.discounticon{
+    width:45px;
+    height:45px;
+    position:relative;
+    right:32px;
+}
+.discountnumber span{
+      font-size:15px;
+     font-weight:500;
+     position:relative;
+     top:5px;
+     right:20px;
+    font-family: inherit;
+}
+.discountnumber div{
+    font-size:30px;
+     font-weight:700;
+     position:relative;
+     right:20px;
+    
+}
+.profiticon{
+    width:50px;
+    height: 50px;
+    position:relative;
+    right:10px;
+
+}
+.profitnumber span{
+   font-size:15px;
+    position: relative;
+    top:5px;
+    font-weight:500;
+    font-family: inherit;
+}
+.profitnumber div{
+    font-size:30px;
+     font-weight:700;
+     
+    
+}

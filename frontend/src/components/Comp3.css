@@ -1,0 +1,118 @@
+.allcomp3{
+    display: flex;
+    justify-content: space-between;
+    align-items:center;
+height:330px;
+margin-top:20px;
+width:100%;
+
+}
+.comp3firstdiv{
+    background-color: #ffff ;
+    height:330px;
+    width: 49.15%;
+
+}
+.comp3firstdivdark{
+    height:330px;
+    width: 49.15%;
+    background-color: rgba(38, 45, 71, 1);
+}
+.comp3firstdivdark span{
+    font-weight: 550;
+    position: relative;
+    top: 30px;
+    left:30px;
+    color:#ffff;
+}
+.comp3seconddivdark{
+    height:330px;
+    width: 49.15%;
+    align-items: center;
+    background-color: rgba(38, 45, 71, 1);
+
+}
+.comp3seconddivdark span{
+      font-weight: 550;
+    position: relative;
+    top: 35px;
+    left:30px;
+    color:#ffff;
+}
+.comp3seconddivdark .comp3table thead th{
+    color:#ffff;
+    font-weight: 600;
+    font-size: 12px;
+   
+}
+.comp3seconddiv{
+    background-color: #ffff ;
+    height:330px;
+    width: 49.15%;
+    align-items: center;
+
+}
+.comp3barchart{
+    
+  width: 90%;
+  height: 330px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.comp3firstdiv span{
+    
+    font-weight: 550;
+    position: relative;
+    top: 30px;
+    left:30px;
+
+}
+.comp3table{
+    width: 90%;
+    height:238px;
+    overflow-x:auto;
+    scrollbar-width:none;
+    position:relative;
+    top:35px;
+    left:30px;
+    
+}
+.comp3table tbody tr{
+    font-size: 12px;
+    font-weight: 400;
+    margin-bottom: 2px;
+    
+    
+}
+
+
+.productcolumn{
+    background-color: #d3f1f5ff;
+    
+}
+.salescolumn{
+    background-color: rgb(155, 225, 237);
+    width:20%;
+    text-align: right;
+    
+}
+.comp3table table{
+    border-collapse: separate;
+    border-spacing:0 7px;
+    width:100%;
+    height: 100%;
+    
+}
+.comp3seconddiv span{
+    font-weight: 550;
+    position: relative;
+    top: 35px;
+    left:30px;
+}
+.comp3table thead th{
+    font-weight: 600;
+    font-size: 12px;
+   
+}
+

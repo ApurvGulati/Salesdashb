@@ -1,0 +1,114 @@
+.allcomp4{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    width:100%;
+    height: 320px;
+    margin-top: 20px;
+
+}
+.comp4first{
+    width:342px;
+    height: 100%;
+    background-color: #ffff;
+
+}
+.comp4firstdark{
+    width:342px;
+    height: 100%;
+    background-color: rgba(38, 45, 71, 1);
+}
+.comp4firstdark .spanfirst{
+      font-weight: 550;
+    position:relative;
+    top:15px;
+    left:15px;
+    color:#ffff;
+}
+.comp4second{
+ width:342px;
+ height:320px;
+ background-color: #ffff;
+}
+.comp4seconddark{
+    width:342px;
+ height:320px;
+ background-color: rgba(38, 45, 71, 1);
+}
+.comp4seconddark .spanofsecond{
+    font-weight: 550;
+    position:relative;
+    top:15px;
+    left:15px;
+    color:#ffff;
+}
+.comp4seconddark .comp4table thead th{
+     font-weight: 600;
+     color:#ffff;
+}
+.comp4third{
+ width:342px;
+ height:320px;
+ background-color: #ffff;
+}
+.comp4pie{
+    width:90%; 
+    height: 90%;
+    position:relative;
+    top:0px;
+    left:8px;
+
+}
+.spanfirst{
+    font-weight: 550;
+    position:relative;
+    top:15px;
+    left:15px;
+    
+}
+.comp4table{
+    
+    width:93%;
+    height:240px;
+    overflow-x:auto;
+    scrollbar-width: none;
+    font-size: 12px;
+    position:relative;
+    top:25px;
+    
+    
+    
+    }
+
+.comp4table table{
+    border-collapse: separate;
+    border-spacing: 0 7px;
+    width:93%;
+    
+    position:relative;
+    left: 20px;
+    
+}
+.tdoftablename{
+    
+    background-color: #d3f1f5ff;
+}
+.tdoftablesales{
+
+   background-color: rgb(155, 225, 237);
+   text-align: right;
+}
+
+.spanofsecond{
+    font-weight: 550;
+    position:relative;
+    top:15px;
+    left:15px;
+    
+}
+.comp4table thead th{
+    font-weight: 600;
+}
+.comp4table tbody tr{
+    font-weight:400;
+}

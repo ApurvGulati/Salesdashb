@@ -1,0 +1,66 @@
+.covercomp1{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    height:60px;
+}
+.covercomp1dark{
+     display:flex;
+    justify-content: space-between;
+    align-items: center;
+    height:60px;
+    background-color: black;
+}
+.covercomp1dark .allselects .selectgroup{
+    color: #FFFF;
+}
+.covercomp1dark span{
+    color:#ffff;
+    width:153px;
+height:40px;
+font-weight: 770;
+font-size: 18px;
+font-family:Arial, Helvetica, sans-serif ;
+}
+.covercomp1dark .allselects .selectgroup select{
+    background-color: rgba(38,45,71,1);
+    color:#FFFF;
+    border:none;
+    outline:none;
+}
+
+
+.covercomp1 span{
+width:153px;
+height:40px;
+font-weight: 770;
+font-size: 18px;
+font-family:Arial, Helvetica, sans-serif ;
+
+}
+.allselects{
+    display: flex;
+    position:relative;
+    top:10px;
+    
+    
+
+}
+.allselects select{
+    margin-right: 5px;
+    width:120px;
+    font-size: 12px;
+    border:none;
+    outline:none;
+}
+.selectgroup{
+    display: flex;
+    flex-direction: column;
+}
+.selectgroup label{
+    font-size: 12px;
+    font-weight: 500;
+}
+.allselects select option{
+    font-size: 12px;
+}

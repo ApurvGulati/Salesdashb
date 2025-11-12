@@ -1,0 +1,60 @@
+.fulltopbar{
+    width:100%;
+    height:60px;
+    background-color: rgba(12,100,112,1);
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.fulltopbardark{
+    background-color: black;
+     width:100%;
+    height:64px;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menubtn {
+    background:none;
+    border:none;
+    height: 18px;
+    width:20px;
+    top:22px;
+    left:23px;
+    margin-right: 14px;
+}
+.menubtn img{
+    width:16px;
+    margin-left:5px;
+}
+
+.salesdashboardtitle {
+    font: inter;
+  color: #ffffff; 
+  width: 162px;
+  height: 0px;
+  top: 31px;
+  left: 71px;
+  size: 20px;
+}
+
+.greeting{
+    color:#ffffff;
+    width:79px ;
+    height:19px ;
+    left:23px ;
+    top: 1750px;
+    font: inter;
+    margin-right: 10px;
+
+
+}
+.profilepic{
+    width:38px;
+    height: 38px;
+    top:13px;
+    left:1854px;
+    border-radius: 50%;
+    margin-right: 10px;
+}

@@ -1,0 +1,28 @@
+.allcomp{
+    padding:10px;
+    display:flex;
+    width:85%;
+    flex-direction:column;
+}
+.allcompdark{
+    background-color: black;
+    padding:10px ;
+    display:flex;
+    width:85%;
+    flex-direction:column;
+}
+.allcompmenuoff{
+    padding:10px;
+    display:flex;
+    width:99%;
+    flex-direction:column;
+}
+.allcompdarkmenuoff{
+    padding:10px;
+    background-color: black;
+    display:flex;
+    width:99%;
+    flex-direction:column;
+    
+
+}
